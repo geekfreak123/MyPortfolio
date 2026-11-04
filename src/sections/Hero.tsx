@@ -112,19 +112,23 @@ export const HeroSection = () => {
             <div className="bg-green-500 size-2.5 rounded-full relative">
               <div className="animate-ping-large bg-green-500 inset-0 rounded-full absolute"></div>
             </div>
-            <div className="text-sm font-medium">
-              Available for new projects
-            </div>
+            <div className="text-sm font-medium">Open to work</div>
           </div>
         </div>
         <div className="max-w-lg mx-auto">
           <h1 className="font-serif text-xl md:text-3xl text-center mt-8 tracking-wide">
-            Hi there I'm <span className="font-semibold tracking-widest bg-gradient-to-r from-emerald-300 to-sky-400 text-transparent bg-clip-text text-3xl md:text-5xl">Rohan Sonawane</span> 👋
+            Hi there I'm{" "}
+            <span className="font-semibold tracking-widest bg-gradient-to-r from-emerald-300 to-sky-400 text-transparent bg-clip-text text-3xl md:text-5xl">
+              Rohan Sonawane
+            </span>{" "}
+            👋
           </h1>
           <p className="mt-4 text-center text-white/60 md:text-lg">
-            I specialize in creating responsive, dynamic web pages with a focus
-            on clean design and smooth user experiences. Let’s discuss how I can
-            help bring your project to life!
+            I'm a Frontend Developer experienced in building responsive web
+            applications and cross-platform mobile apps using React, Next.js,
+            React Native, and Expo. I enjoy creating intuitive user experiences,
+            adapting to different platforms, and turning ideas into impactful
+            products.
           </p>
         </div>
         <div className="flex flex-col items-center md:flex-row justify-center mt-8 gap-4">

@@ -1,17 +1,17 @@
-import Qkart from "@/assets/images/Qkart.png";
-import nikeLandingPage from "@/assets/images/nike-landing-page.png";
+import RankDekho from "@/assets/images/RankDekho.png";
+import Fudrun from "@/assets/images/fudrun.png";
+import FudrunVendor from "@/assets/images/fudrun-vendor.png";
+import Teawale from "@/assets/images/teawale.png";
+import nikeLandingPage from "@/assets/images/nike-landing-page-preview.png";
 import XBoard from "@/assets/images/XBoard.png";
-import Image from "next/image";
-import CheckCircleIcon from "@/assets/icons/check-circle.svg";
-import ArrowUpRightIcon from "@/assets/icons/arrow-up-right.svg";
-import GithubIcon from "@/assets/icons/github.svg";
-import { Card } from "@/components/Card";
 import { SectionHeader } from "@/components/SectionHeader";
+import { Project, ProjectsTabs } from "@/components/TabSwitcher";
 
-const portfolioProjects = [
+const portfolioProjects: Project[] = [
   {
-    company: "Crio.Do",
-    title: "Qkart",
+    category: "web",
+    company: "Zedex",
+    title: "Rank Dekho",
     results: [
       {
         title:
@@ -26,12 +26,11 @@ const portfolioProjects = [
           "Utilized REST APIs to dynamically load and render data served by the backend server",
       },
     ],
-    liveLink: "https://rohan-sonawane-qkart-frontend.vercel.app/",
-    githubLink:
-      "https://github.com/geekfreak123/sonawanerohan502-ME_QKART_FRONTEND_V2",
-    image: Qkart,
+    liveLink: "https://rankdekho.com/",
+    image: RankDekho,
   },
   {
+    category: "web",
     company: "Self-made",
     title: "Nike Landing Page",
     results: [
@@ -53,21 +52,83 @@ const portfolioProjects = [
     image: nikeLandingPage,
   },
   {
+    category: "web",
     company: "Crio.Do",
     title: "XBoard",
     results: [
       {
-        title: "Utilized the figma file to understand the design requirements",
+        title: "Utilized the Figma file to understand the design requirements",
       },
-      { title: "Used Accordions and Image Carousel to improve UI" },
       {
-        title: "Fetched news content from flipboard's RSS feed using REST API",
+        title: "Used Accordions and Image Carousel to improve UI",
+      },
+      {
+        title: "Fetched news content from Flipboard's RSS feed using REST API",
       },
     ],
     liveLink: "https://xboard-rohan123.netlify.app/",
     githubLink:
       "https://github.com/geekfreak123/sonawanerohan502-ME_BUILDOUT_XBOARD",
     image: XBoard,
+  },
+
+  // Mobile Apps
+  {
+    category: "mobile",
+    company: "Zedex",
+    title: "Fudrun",
+    results: [
+      {
+        title: "Project overview and description coming soon.",
+      },
+      {
+        title: "Key features and technologies will be added soon.",
+      },
+      {
+        title: "Google Play listing will be updated soon.",
+      },
+    ],
+    liveLink:
+      "https://play.google.com/store/apps/details?id=com.zedexinfo.teawaleCafe&hl=en_IN",
+    image: Fudrun,
+  },
+  {
+    category: "mobile",
+    company: "Zedex",
+    title: "Fudrun - Vendor",
+    results: [
+      {
+        title: "Project overview and description coming soon.",
+      },
+      {
+        title: "Key features and technologies will be added soon.",
+      },
+      {
+        title: "Google Play listing will be updated soon.",
+      },
+    ],
+    liveLink:
+      "https://play.google.com/store/apps/details?id=com.fudrunVendor.app&hl=en_IN",
+    image: FudrunVendor,
+  },
+  {
+    category: "mobile",
+    company: "Zedex",
+    title: "Teawale",
+    results: [
+      {
+        title: "Project overview and description coming soon.",
+      },
+      {
+        title: "Key features and technologies will be added soon.",
+      },
+      {
+        title: "Google Play listing will be updated soon.",
+      },
+    ],
+    liveLink:
+      "https://play.google.com/store/apps/details?id=com.zedexinfo.teawale&hl=en_IN",
+    image: Teawale,
   },
 ];
 
@@ -80,70 +141,7 @@ export const ProjectsSection = () => {
           title="Featured Projects"
           description="See how I transform concepts into digital experiences."
         />
-        <div className="flex flex-col mt-10 md:mt-20 gap-20">
-          {portfolioProjects.map((project, projectIndex) => (
-            <Card
-              key={project.title}
-              className="px-8 pt-8 pb-0 md:pt-12 md:px-10 lg:pt-16 lg:px-20 sticky"
-              style={{
-                top: `calc(64px + ${projectIndex * 40}px)`,
-              }}
-            >
-              <div className="lg:grid lg:grid-cols-2 lg:gap-16">
-                <div className="lg:pb-16">
-                  <div className="bg-gradient-to-r from-emerald-300 to-sky-400 inline-flex gap-2 font-bold uppercase tracking-widest text-sm text-transparent bg-clip-text">
-                    <span>{project.company}</span>
-                  </div>
-                  <h3 className="font-serif text-2xl md:text-4xl mt-2 md:mt-5">
-                    {project.title}
-                  </h3>
-                  <hr className="border-t-2 border-white/5 mt-4 md:mt-5" />
-                  <ul className="flex flex-col gap-4 mt-4 md:mt-5">
-                    {project.results.map((result) => (
-                      <li className="flex gap-2 text-sm md:text-base text-white/50">
-                        <CheckCircleIcon className="size-5 md: size-6" />
-                        <span>{result.title}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <div className="flex flex-col md:flex-row gap-6 mt-8">
-                    <a
-                      href={project.liveLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <button className="bg-white text-gray-950 h-12 w-full md:w-auto px-8 rounded-xl font-semibold inline-flex items-center justify-center gap-2">
-                        <span className="text-center lg:text-sm">
-                          Visit Live Site
-                        </span>
-                        <ArrowUpRightIcon className="size-4" />
-                      </button>
-                    </a>
-                    <a
-                      href={project.githubLink}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <button
-                        className="bg-white text-gray-950 h-12 w-full
-                        md:w-auto px-16 rounded-xl font-semibold inline-flex items-center justify-center"
-                      >
-                        <GithubIcon className="size-8" />
-                      </button>
-                    </a>
-                  </div>
-                </div>
-                <div className="relative">
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    className="mt-8 -mb-4 md:-mb-0 lg:mt-0 lg:absolute lg:h-full lg:w-auto lg:max-w-none"
-                  />
-                </div>
-              </div>
-            </Card>
-          ))}
-        </div>
+        <ProjectsTabs projects={portfolioProjects} />
       </div>
     </section>
   );
