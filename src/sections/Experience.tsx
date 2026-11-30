@@ -126,7 +126,7 @@ export const Experience = () => {
                     ZedexInfo
                   </h3>
 
-                  <p className="mt-3 text-lg text-white/70">
+                  <p className="mt-3 text-lg text-white/60">
                     Junior Frontend Developer
                   </p>
                 </div>
