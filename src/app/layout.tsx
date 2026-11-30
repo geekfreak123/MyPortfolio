@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Calistoga } from "next/font/google";
-// @ts-expect-error Global styles are handled by Next.js.
 import "./globals.css";
 import { twMerge } from "tailwind-merge";
 
@@ -28,7 +27,7 @@ export default function RootLayout({
         className={twMerge(
           inter.variable,
           calistoga.variable,
-          "bg-gray-900 text-white antialiased font-sans",
+          "bg-gray-900 text-white antialiased font-sans"
         )}
       >
         {children}
